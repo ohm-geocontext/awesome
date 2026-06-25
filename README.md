@@ -1,8 +1,6 @@
 # Awesome GeoContext [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of projects that read, write, or are built on **[GeoContext](https://geocontext.info)** — a free, declarative way to publish a map of any public dataset.
-
-[GeoContext](https://geocontext.info) turns a map into a file in a repo. Describe a basemap, your data, and the layers in one small `geocontext.json`, commit it to any **public** GitHub repo, and open it as an interactive map — no fork, no build, no account. The engine fetches your config and data over a CDN and renders the map; the repo stays the source of truth, and the map follows when you push.
+> A curated list of projects that read, write, or are built on **[GeoContext](https://geocontext.info)** 
 
 This list collects the tools that **produce** that format, the engine and spec that **consume** it, and real maps published with it. Contributions welcome — see [Contributing](#contributing).
 
@@ -18,7 +16,7 @@ This list collects the tools that **produce** that format, the engine and spec t
 
 The core that turns a `geocontext.json` into a map, and the specification that defines it.
 
-- [geocontext-front](https://github.com/ohm-geocontext/geocontext-front) — The GeoContext engine: it reads a `geocontext.json` from any public GitHub repo (served over jsDelivr) and renders an interactive, plugin-driven map. Every basemap and data format is a small library contributors can add. Powers [OpenHistoryMap](https://www.openhistorymap.org). Apache-2.0.
+- [geocontext-front](https://github.com/ohm-geocontext/geocontext-front) — The GeoContext engine: it reads a `geocontext.json` from any public GitHub repo (served over jsDelivr) and renders an interactive, plugin-driven map. Every basemap and data format is a small library contributors can add. Apache-2.0.
 - [Format specification — `FORMAT.md`](https://github.com/ohm-geocontext/geocontext-front/blob/rewrite/angular-latest/FORMAT.md) — The complete `geocontext.json` schema: top-level fields, datasource types, layer types, backgrounds, DEM/terrain, and `detail` panels with media.
 - [geocontext.info](https://geocontext.info) — Project home: the idea behind GeoContext, a copy-paste quick start, and links to the viewer and spec.
 - [Live viewer](https://www.openhistorymap.org/geocontext-front/) — The hosted engine. Open any public repo's map at `…/geocontext-front/<user>/<repo>/map`.
@@ -36,7 +34,8 @@ Tools that write the format, so you don't have to hand-edit JSON.
 
 Public repositories that publish a `geocontext.json` / `gcx.json` and render as a live map.
 
-- [Archeolucia/theatres](https://github.com/Archeolucia/theatres) — Ancient theatres mapped from a `gcx.json` repository; the engine's official worked example. [Open the map ›](https://www.openhistorymap.org/geocontext-front/Archeolucia/theatres/map)
+- [Archeolucia/theatres](https://github.com/Archeolucia/theatres) - Ancient theatres mapped from a `gcx.json` repository; the engine's official worked example. [Open the map ›](https://geocontext.info/geocontext-front/Archeolucia/theatres/map)
+- [Valle Trebba](https://github.com/openhistorymap/valle_trebba) - The Ferrara University excavation of the Valle Trebba. [Open the map ›](https://geocontext.info/geocontext-front/openhistorymap/valle_trebba/map)
 - **Your map here.** Published a `geocontext.json`? Add it — see [Contributing](#contributing).
 
 ## Contributing
