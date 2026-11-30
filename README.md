@@ -35,6 +35,8 @@ Tools that write the format, so you don't have to hand-edit JSON.
 Public repositories that publish a `geocontext.json` / `gcx.json` and render as a live map.
 
 - [Archeolucia/theatres](https://github.com/Archeolucia/theatres) - Ancient theatres mapped from a `gcx.json` repository; the engine's official worked example. [Open the map ›](https://geocontext.info/geocontext-front/Archeolucia/theatres/map)
+- [Domasław 10/11/12 and Chrzanów 4](https://github.com/openhistorymap/domaslaw) — A Lusatian Urnfield cemetery near Wrocław rebuilt from its open 2022 source catalogue (IAE PAN, CC BY-SA 3.0 PL): 1,548 features on a schematic excavation-grid plan, with catalogue cards, 999 plates and a Storybook narration. [Open the map ›](https://geocontext.info/geocontext-front/openhistorymap/domaslaw/map)
+- [Gazetteer of Markets and Fairs in England and Wales to 1516](https://github.com/openhistorymap/gazetteer-markets-fairs) — Samantha Letters' gazetteer (Centre for Metropolitan History, IHR; CC BY 4.0) recovered from its 2013 website: 2,415 places and 5,531 markets and fairs mapped from their National Grid references, with a Storybook narration. [Open the map ›](https://geocontext.info/geocontext-front/openhistorymap/gazetteer-markets-fairs/map)
 - [Valle Trebba](https://github.com/openhistorymap/valle_trebba) - The Ferrara University excavation of the Valle Trebba. [Open the map ›](https://geocontext.info/geocontext-front/openhistorymap/valle_trebba/map)
 - **Your map here.** Published a `geocontext.json`? Add it — see [Contributing](#contributing).
 
