@@ -12,7 +12,7 @@ An entry should be clearly connected to the `geocontext.json` / `gcx.json` forma
   (editors, exporters, QGIS plugins, generators, libraries).
 - **Maps and datasets in the wild** — a **public** repository that contains a
   working `geocontext.json` or `gcx.json` and renders in the
-  [live viewer](https://www.openhistorymap.org/geocontext-front/).
+  [live viewer](https://geocontext.info/geocontext-front/).
 
 If it doesn't read or write the format, it probably belongs somewhere else.
 
